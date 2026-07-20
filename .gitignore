@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.DS_Store
+*.log
+.env*
+!.env.example
+.chrome-test
+.edge-test
+.*screenshot*.png
+.desktop.png
+.mobile*.png
