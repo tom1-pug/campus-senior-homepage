@@ -10,3 +10,5 @@ out
 .*screenshot*.png
 .desktop.png
 .mobile*.png
+
+.vercel

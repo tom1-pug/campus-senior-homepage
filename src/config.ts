@@ -24,7 +24,7 @@ export type ProfileButton =
     };
 
 export const siteConfig = {
-  siteUrl: "https://example.com",
+  siteUrl: "https://xiaowang.jennifer-lab.me",
   nickname: "工师小王学长",
   tagline: "吉林工师 · 新生答疑",
   avatar: "/avatar-xiaowang.jpg",
